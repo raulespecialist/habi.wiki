@@ -1,1 +1,0 @@
-Modelo de negocio para el modulo de "Me gusta"
