@@ -2,13 +2,19 @@ Modelo para el modulo "Me gusta"
 
 El concepto para el modulo "Me gusta"
 
-Opción extendida
+## Opción extendida
 Seria crear en Django un nuevo modelo que guarde objetos con los siguientes atributos
 modelo:
+
+
 **Likes**
+
 parámetros:
+
 **propiedad** - relacionado a la propiedad que se le dio like.
+
 **usuario** - relacionado al usuario a que reacciona.
+
 ```
 `CREATE TABLE `likes` (`
   ``id` int(11) NOT NULL AUTO_INCREMENT,`
@@ -25,4 +31,5 @@ parámetros:
 
 Al modelo property se debería agregar un nuevo atributo llamado likes que seria un integro que se suma cada vez que aya una reacción, esta lógica debería integrarse en la vista viewset `PropertyListView` dentro del archivo `api/views.py` 
 
+## Opcion sensilla
 El modelo likes no es necesario si no se desea almacenar el usuario que reacciona a cada propiedad, por ejemplo usuarios anónimos.
